@@ -4,6 +4,8 @@ A Super Nintendo demake of the [Picross web game](https://github.com/austinthede
 
 ![Title, free play, a puzzle list, a 10x10 and a 15x15 board, a result, the badge shelf, murals](images/screens.png)
 
+**[Download the latest ROM](https://github.com/austinthedeveloper/picross-snes/releases/latest)** and open it in Mesen 2 or bsnes, or put it on a flash cart.
+
 ## At a glance
 
 | | |
@@ -13,7 +15,7 @@ A Super Nintendo demake of the [Picross web game](https://github.com/austinthede
 | Modes | Relaxed, Hearts (3 mistakes) |
 | Progress | 10 ranks, a bronze/silver/gold badge per collection, 21 achievements |
 | Sound | 12 synthesized effects (SNESMOD) |
-| Status | Pre-release. Checked by host tests and headless emulator runs; not yet played on hardware |
+| Status | [v0.2.0](https://github.com/austinthedeveloper/picross-snes/releases/tag/v0.2.0), the first release. Checked by host tests and headless emulator runs; not yet played on hardware |
 
 ## Pages
 

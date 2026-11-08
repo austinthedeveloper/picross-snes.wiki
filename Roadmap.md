@@ -5,9 +5,9 @@ The live view is the **[project board](https://github.com/users/austinthedevelop
 | Milestone | What | State |
 | --- | --- | --- |
 | M0: Foundation | Repo, toolchain, docs, puzzle import, tests | Done |
-| M1: Free play (v0.1) | Every puzzle playable; records, rank, badges, achievements | In review ([#1](https://github.com/austinthedeveloper/picross-snes/pull/1)) |
-| M2: Polish (v0.2) | Sound, 16 px cells, thumbnail, murals | In review ([#2](https://github.com/austinthedeveloper/picross-snes/pull/2), [#3](https://github.com/austinthedeveloper/picross-snes/pull/3), [#4](https://github.com/austinthedeveloper/picross-snes/pull/4)) |
-| M3: First release | Play-test by hand, real hardware, CI, a tagged ROM | Next |
+| M1: Free play (v0.1) | Every puzzle playable; records, rank, badges, achievements | Done ([#1](https://github.com/austinthedeveloper/picross-snes/pull/1)) |
+| M2: Polish (v0.2) | Sound, 16 px cells, thumbnail, murals | Done ([#2](https://github.com/austinthedeveloper/picross-snes/pull/2), [#3](https://github.com/austinthedeveloper/picross-snes/pull/3), [#4](https://github.com/austinthedeveloper/picross-snes/pull/4)) |
+| M3: First release | CI and the v0.2.0 release done; play-test by hand and real hardware to go | In progress |
 
 ## Cut from version 1
 

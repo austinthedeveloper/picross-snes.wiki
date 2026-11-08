@@ -31,8 +31,23 @@ A ROM build prints the free ROM space. When it goes negative, grow `ROMBANKS` an
 
 ## Playing it
 
+- **Download:** every [release](https://github.com/austinthedeveloper/picross-snes/releases) has the ROM (`picross-94-vX.Y.Z.sfc`), its symbols and a SHA-256. Every CI run also uploads a ROM built from its commit (Actions → the run → Artifacts).
 - **Emulator:** open the `.sfc` in Mesen 2 / MesenCE or bsnes. Battery saves land next to the emulator's save folder, named after the ROM file. Since the release ROM's name includes the commit, a new build starts with a new save unless you copy the `.srm` across.
 - **Real hardware:** any flash cart that supports LoROM with battery SRAM (8 KiB). This hasn't been tried yet ([#20](https://github.com/austinthedeveloper/picross-snes/issues/20)).
+
+## CI and releases
+
+[ADR-009](https://github.com/austinthedeveloper/picross-snes/blob/main/docs/decisions/ADR-009-ci-and-releases.md) has the details.
+
+- **CI** (`.github/workflows/ci.yml`) runs on every PR and every push to `main`: `make check`, `make release`, a size check, and the ROM uploaded as an artifact. It installs PVSnesLib 4.6.0 from its Linux release zip (`.github/actions/setup-pvsneslib`).
+- **Releasing:**
+  1. Bump `VERSION_NAME` in the Makefile.
+  2. Write `docs/releases/vX.Y.Z.md`.
+  3. Merge the PR.
+  4. Tag the merge commit `vX.Y.Z` and push the tag.
+
+  `release.yml` checks the tag against `VERSION_NAME`, builds the tagged commit, and publishes the release with the notes. If a run fails, re-run it by hand with the same tag.
+- A Linux build is not byte-identical to a macOS build of the same commit, so smoke-test the published ROM itself.
 
 ## Cartridge facts
 
